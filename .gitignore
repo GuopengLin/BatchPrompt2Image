@@ -1,0 +1,17 @@
+.DS_Store
+**/.DS_Store
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.claude/
+
+.env
+.env.*
+
+config/gpt-image.config.json
+config/openai.config.json
+config/*.local.json
+
+input/
+output/

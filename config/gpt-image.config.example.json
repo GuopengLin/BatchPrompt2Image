@@ -1,0 +1,13 @@
+{
+  "provider": "azure",
+  "endpoint": "https://<your-resource>.services.ai.azure.com/openai/v1",
+  "model": "",
+  "deployment": "gpt-image-2-1",
+  "api_key": "",
+  "size": "2048x1152",
+  "quality": "",
+  "request_timeout": 900,
+  "max_req_per_min": 5,
+  "max_concurrency": 3,
+  "max_retries": 3
+}
